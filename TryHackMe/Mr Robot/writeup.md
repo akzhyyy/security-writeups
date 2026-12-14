@@ -12,7 +12,7 @@ Here's how I approached it, what I found, the commands I used, and how the whole
 
 ---
 
-## 🎯 Lab details
+##  Lab details
 
 | Detail | Value |
 |---|---|
@@ -25,7 +25,7 @@ Here's how I approached it, what I found, the commands I used, and how the whole
 | Main focus | Web Pentesting & Linux |
 | Objective | Find all 3 keys and get root |
 
-## 🧰 Tools used
+##  Tools used
 
 - Nmap
 - Gobuster
@@ -115,7 +115,7 @@ curl http://10.23.45.234/key-1-of-3.txt
 ```
 
 <details>
-<summary>🔑 Key 1 — reveal</summary>
+<summary>  Key 1 — reveal</summary>
 
 `073403c8a58a1f80d943455fb30724b9`
 
@@ -236,9 +236,6 @@ http://10.23.45.234/wp-admin/
 
 And I was in.
 
-📸 *Screenshot: WordPress dashboard*
-
----
 
 # 04. Initial Access — getting a shell
 
@@ -332,8 +329,6 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 ```
 
 Now I had a more comfortable shell to work with.
-
-📸 *Screenshot: Reverse shell connection*
 
 ---
 
@@ -475,7 +470,7 @@ cat /home/robot/key-2-of-3.txt
 ```
 
 <details>
-<summary>🔑 Key 2 — reveal</summary>
+<summary>  Key 2 — reveal</summary>
 
 `822c73956184f694993bede3eb39f959`
 
@@ -572,8 +567,6 @@ That confirmed the privilege escalation worked.
 
 I now had root-level access to the machine.
 
-📸 *Screenshot: SUID Nmap privilege escalation*
-
 ---
 
 # 08. The Final Key — root access
@@ -606,7 +599,7 @@ cat /root/key-3-of-3.txt
 ```
 
 <details>
-<summary>🔑 Key 3 — reveal</summary>
+<summary>  Key 3 — reveal</summary>
 
 `04787ddef27c3dee1ee161b21670b4e4`
 
@@ -672,7 +665,7 @@ robots.txt
 
 ---
 
-# 🧠 What I took away from this room
+#  What I took away from this room
 
 This was a fun challenge because it showed how a bunch of small security issues can come together to compromise an entire machine.
 
@@ -691,7 +684,7 @@ The biggest takeaway for me was that enumeration matters. Every little detail ca
 
 ---
 
-## 🔐 A few security takeaways
+##  A few security takeaways
 
 If this were a real system, these are the things I'd recommend fixing:
 
@@ -714,7 +707,7 @@ It gave me a chance to work through the full process — starting with basic rec
 
 Definitely one worth keeping in the lab collection.
 
-**Another box down. More to learn.** 🤖
+**Another box down. More to learn.** 
 
 ---
 
